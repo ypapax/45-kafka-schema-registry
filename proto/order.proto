@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package order;
+
+option go_package = "./orderpb";
+
+// Схема заказа — контракт между
+// продюсером и консюмером.
+//
+// Поменять int32 → float?
+// Schema Registry не даст.
+// Breaking change.
+
+message Order {
+  int32  amount  = 1; // копейки
+  string product = 2;
+}
